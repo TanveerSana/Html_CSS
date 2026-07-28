@@ -1,0 +1,16 @@
+.sample-image1{
+    width: 300px;
+    border-radius: 50px;
+}
+
+.sample-image2{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.sample-image3{
+    width: 300px;
+    height: 300px;
+    border-radius: 500px;
+}

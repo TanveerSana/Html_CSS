@@ -1,0 +1,72 @@
+.Oliver, .munchkin, .Tommy {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+    vertical-align: top;
+    display: flex;
+    align-items: center; 
+    gap: 20px;
+    
+    
+}
+.Oliver:hover, .munchkin:hover, .Tommy:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.name {
+    font-weight: bold;
+    font-family: Arial;
+    display: flex;
+}
+.description {
+    font-size: 14px;
+    color: #666;
+    margin-top: 5px;
+    font-family: Arial;
+    max-width: 700px;
+}
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+    align-items: end;
+
+}
+button:hover {
+    background-color: #45a049;
+}
+button:active {
+    background-color: #3e8e41;   
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.text {
+    font-family: Arial;
+    vertical-align: top;
+    margin-right: 20px;
+    width: 700px;
+    align-items: start;
+    flex:1;
+}
+.image {
+    display: flex; 
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+
+}
+.profile-image {
+    width: 100%;
+    border-radius: 70px;
+}
+.button-container {
+    margin-top: 10px;
+    vertical-align: top;
+    align-items: end;
+}

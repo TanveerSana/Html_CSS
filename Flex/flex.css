@@ -1,0 +1,33 @@
+.flex-container{
+    height: 70px;
+    display: flex;
+    gap: 50px;
+}
+.first-section{
+    width: 100px;
+}
+.second-section{
+    flex: 1;
+    flex-direction: row;
+    justify-content: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+.third-section{
+    width: 200px;
+}
+.nav-button{
+    margin: 15px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-top: 10px;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+.search-bar{
+    height: 25px;
+    border-radius: 50px;
+    margin: 15px;
+    width: 400px;
+}

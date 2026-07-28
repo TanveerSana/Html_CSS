@@ -1,0 +1,27 @@
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    border-bottom: 1px solid;
+    border-bottom-color: grey;
+    background-color: white;
+}
+.container{
+    padding-top: 80px;
+    padding-left: 70px;
+}
+.side-bar{
+    position: fixed;
+    bottom: 0;
+    top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-right: 10px;
+    background-color: grey;
+}
+.side-image{
+    width: 50px;
+    border-radius: 25px;
+}

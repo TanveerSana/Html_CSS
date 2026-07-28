@@ -1,0 +1,54 @@
+.Oliver {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+    display: inline-block;
+    vertical-align: top;
+    width: 200px;
+}
+.munchkin {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+    display: inline-block;
+    vertical-align: top;
+    width: 200px;
+}
+.Tommy {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+    display: inline-block;
+    vertical-align: top;
+    width: 200px;
+}
+.Oliver:hover, .munchkin:hover, .Tommy:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.name {
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: Arial;
+    margin-bottom: 0px;
+}
+.description {
+    font-size: 14px;
+    color: #666;
+    margin-top: 5px;
+    font-family: Arial;
+}
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: #45a049;
+}
+button:active {
+    background-color: #3e8e41;   
+}

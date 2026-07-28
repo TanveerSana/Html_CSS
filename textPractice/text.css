@@ -1,0 +1,34 @@
+p{
+        font-family: Arial;
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+    .price{
+        font-size: 30px;
+        color: green;
+    }
+    .currency{
+        font-size: 15px;
+        color: grey;
+    }
+    .price_new{
+        font-size: 20px;
+        color: red;
+    }
+    .message{
+        margin-top: 10px;
+        font-size: 15px;
+        color: black;
+        width: 200px;
+        text-align: center;
+    }
+    .id{
+        color: blue;
+    }
+    .id:hover{
+        text-decoration: underline;
+    }
+    .handle{
+        font-size: 15px;
+        color: grey;
+    }
